@@ -91,6 +91,7 @@ public class VentanaProductos extends HBox {
 
         TableColumn<Producto, String> columnaCodigo = new TableColumn<>("Código");
         columnaCodigo.setCellValueFactory(datos -> new SimpleStringProperty(String.valueOf(datos.getValue().getCodProducto())));
+        columnaCodigo.setMinWidth(60);
         columnaCodigo.setMaxWidth(80);
         TableColumn<Producto, String> columnaNombre = new TableColumn<>("Nombre");
         columnaNombre.setCellValueFactory(datos -> new SimpleStringProperty(datos.getValue().getNombreProducto()));
